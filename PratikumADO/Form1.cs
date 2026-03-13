@@ -20,7 +20,7 @@ namespace PratikumADO
         private void Koneksi()
         {
             conn = new SqlConnection(
-                "Data Source=LAPTOP-F1UN2CSV\\BIMO13;Initial Catalog=DBAkademiADO;Integrated Security=True"
+                "Data Source=LAPTOP-F1UN2CSV\\BIMO13;Initial Catalog=DBAkademikADO;Integrated Security=True"
             );
         }
         public Form1()
@@ -153,13 +153,13 @@ private void button6_Click(object sender, EventArgs e)
                 {
                     Koneksi();
                     conn.Open();
-                    string query = "INSERT INTO ProgramStudi VALUES ('TI402D','Perancangan Sawit')";
+                    string query = "INSERT INTO ProgramStudi VALUES ('MI01','Manajemen Informatika')";
                     cmd = new SqlCommand(query, conn);
 
                     int hasil = cmd.ExecuteNonQuery();
                     if (hasil > 0)
                     {
-                        MessageBox.Show("Data Program Studi TI402D berhasil ditambahkan!", "Sukses");
+                        MessageBox.Show("Data Program Studi MI01 berhasil ditambahkan!", "Sukses");
                     }
 
                     conn.Close();

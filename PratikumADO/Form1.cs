@@ -46,5 +46,25 @@ namespace PratikumADO
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Koneksi();
+                conn.Open();
+
+                string query = "SELECT COUNT (*) FROM Mahasiswa";
+
+                cmd = new SqlCommand(query, conn);
+                int count = (int)cmd.ExecuteScalar();
+                txtHasil.Text = count.ToString();
+                conn.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
     }
 }

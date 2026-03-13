@@ -113,7 +113,15 @@ namespace PratikumADO
                 conn.Open();
                 string query = "UPDATE MataKuliah SET SKS = 4 WHERE KodeMK = 'TI402D'";
                 cmd = new SqlCommand(query, conn);
+                int hasil = cmd.ExecuteNonQuery();
+                MessageBox.Show("Data Mk berhasil diupdate : " + hasil);
+                conn.Close();
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error Latihan 2: " + ex.Message);
+            }
+        }
         }
     }
 }

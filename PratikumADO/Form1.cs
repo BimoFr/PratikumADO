@@ -104,5 +104,16 @@ namespace PratikumADO
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Koneksi();
+                conn.Open();
+                string query = "UPDATE MataKuliah SET SKS = 4 WHERE KodeMK = 'TI402D'";
+                cmd = new SqlCommand(query, conn);
+            }
+        }
     }
 }

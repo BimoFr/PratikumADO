@@ -98,29 +98,29 @@
             // 
             // button5
             // 
-            this.button5.Location = new System.Drawing.Point(231, 384);
+            this.button5.Location = new System.Drawing.Point(225, 384);
             this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(75, 23);
+            this.button5.Size = new System.Drawing.Size(102, 23);
             this.button5.TabIndex = 6;
-            this.button5.Text = "button5";
+            this.button5.Text = "Hitung Dosen";
             this.button5.UseVisualStyleBackColor = true;
             // 
             // button6
             // 
-            this.button6.Location = new System.Drawing.Point(394, 384);
+            this.button6.Location = new System.Drawing.Point(387, 384);
             this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(75, 23);
+            this.button6.Size = new System.Drawing.Size(91, 23);
             this.button6.TabIndex = 7;
-            this.button6.Text = "button6";
+            this.button6.Text = "Update SKS";
             this.button6.UseVisualStyleBackColor = true;
             // 
             // button7
             // 
-            this.button7.Location = new System.Drawing.Point(529, 384);
+            this.button7.Location = new System.Drawing.Point(523, 384);
             this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(75, 23);
+            this.button7.Size = new System.Drawing.Size(84, 23);
             this.button7.TabIndex = 8;
-            this.button7.Text = "button7";
+            this.button7.Text = "Insert Prodi";
             this.button7.UseVisualStyleBackColor = true;
             // 
             // Form1

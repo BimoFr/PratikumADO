@@ -15,6 +15,13 @@ namespace PratikumADO
     {
         SqlConnection conn;
         SqlCommand cmd;
+
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=LAPTOP-F1UN2CSV\\BIMO13;Initial Catalog=DBAkademiADO;Integrated Security=True"
+            );
+        }
         public Form1()
         {
             InitializeComponent();

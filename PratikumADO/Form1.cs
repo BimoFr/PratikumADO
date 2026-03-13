@@ -121,7 +121,7 @@ namespace PratikumADO
             {
                 MessageBox.Show("Error Latihan 2: " + ex.Message);
             }
-        }
+        
         }
     }
 }

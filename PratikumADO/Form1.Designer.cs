@@ -114,6 +114,7 @@
             this.button6.TabIndex = 7;
             this.button6.Text = "Update SKS";
             this.button6.UseVisualStyleBackColor = true;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
             // button7
             // 

@@ -123,5 +123,28 @@ namespace PratikumADO
             }
         
         }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Koneksi();
+                conn.Open();
+                string query = "INSERT INTO ProgramStudi VALUES ('TI402D','Perancangan Sawit')";
+                cmd = new SqlCommand(query, conn);
+
+                int hasil = cmd.ExecuteNonQuery();
+                if (hasil > 0)
+                {
+                    MessageBox.Show("Data Program Studi TI402D berhasil ditambahkan!", "Sukses");
+                }
+
+                conn.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error Latihan 3: " + ex.Message);
+            }
+        }
     }
 }
